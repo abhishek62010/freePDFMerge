@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF Merge Pro</title>
+  <link rel="stylesheet" href="merge.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📄 PDF Merge Pro</h1>
+      <p>Select specific pages from multiple PDFs and merge them seamlessly</p>
+    </div>
+
+    <div class="main-content">
+      <div class="upload-section" onclick="document.getElementById('fileInput').click()">
+        <div class="upload-icon">📁</div>
+        <div class="upload-text">Click to upload PDF files</div>
+        <div class="upload-subtext">Or drag and drop files here • Multiple files supported</div>
+        <input type="file" id="fileInput" accept=".pdf" multiple />
+      </div>
+
+      <div class="controls">
+        <div class="control-group"><button class="control-btn" onclick="selectAllPages()">Select All Pages</button></div>
+        <div class="control-group"><button class="control-btn" onclick="deselectAllPages()">Deselect All</button></div>
+        <div class="control-group"><button class="control-btn" onclick="clearAllFiles()">Clear All Files</button></div>
+      </div>
+
+      <div class="pdf-list" id="pdfList"></div>
+
+      <button class="merge-btn" id="mergeBtn" onclick="mergePDFs()" disabled>🔄 Merge Selected Pages</button>
+
+      <div class="progress" id="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <div id="status"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="merge.js"></script>
+</body>
+</html>
