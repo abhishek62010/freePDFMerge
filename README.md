@@ -4,7 +4,7 @@ A free tool to merge PDF files online.
 use this https://abhishek62010.github.io/freePDFMerge/pdfmerge.html 
 
 ## Features
-
+- very easy
 - Upload and merge multiple PDF files quickly.
 - User-friendly interface for easy PDF management.
 - Secure: your files are never stored longer than necessary.
